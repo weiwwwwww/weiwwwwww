@@ -1,26 +1,32 @@
 # Small tools for the files you already have
 
-修复压缩包里的乱码，保住表格里的编号，核对搬家后的照片。
+压缩包乱码、表格丢了前导零、相册迁移后找不到原片，都可以直接用示例试一遍。
 
-Try the built-in examples first. The tools process your files on your own device.
+Try the examples without choosing a personal file. Each tool also runs offline from a single HTML file. Your files stay on your device.
 
 ### [ZipName Lab](https://github.com/weiwwwwww/zip-name-lab) · ZIP 文件名修复
 
-One archive, two encodings. Preview Chinese and Japanese names side by side and choose what reads correctly for each file. Save a UTF-8 copy without recompressing the contents.
+一个 ZIP 里中文、日文各用一种编码？先逐项选，再筛出一批一起改，选错可以撤销。
 
-[Try the mixed ZIP](https://weiwwwwww.github.io/zip-name-lab/)　[离线版](https://github.com/weiwwwwww/zip-name-lab/releases/latest/download/zip-name-lab.html)　[中文说明](https://github.com/weiwwwwww/zip-name-lab/blob/main/README.zh-CN.md)
+Compare filename decodings side by side. Fix a filtered group, keep individual picks and save a UTF-8 copy without recompressing the contents.
+
+[Try a mixed ZIP](https://weiwwwwww.github.io/zip-name-lab/) · [72 个文件的例子](https://github.com/weiwwwwww/zip-name-lab/blob/main/checklist.zh-CN.md) · [离线版](https://github.com/weiwwwwww/zip-name-lab/releases/latest/download/zip-name-lab.html) · [中文说明](https://github.com/weiwwwwww/zip-name-lab/blob/main/README.zh-CN.md)
 
 ### [ID Sheet](https://github.com/weiwwwwww/id-sheet) · 长编号保真
 
-Keep `000421` intact when a CSV reaches Excel. Match a returned table by key and catch missing records, changed IDs and lost leading zeros even if the rows moved.
+Excel 中的 `000421` 回传后变成了 `421`？即使行序打乱，也能按记录号查出差异。
 
-[Try the parcel example](https://weiwwwwww.github.io/id-sheet/)　[离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-sheet.html)　[中文说明](https://github.com/weiwwwwww/id-sheet/blob/main/README.zh-CN.md)
+Keep IDs intact on the way into Excel. Match returned XLSX or CSV rows by key and download a review with the original row numbers.
+
+[Try the parcel example](https://weiwwwwww.github.io/id-sheet/) · [离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-sheet.html) · [中文说明](https://github.com/weiwwwwww/id-sheet/blob/main/README.zh-CN.md)
 
 ### [Photo Transfer Check](https://github.com/weiwwwwww/photo-transfer-check) · 相册迁移核对
 
-Both folders hold five files. Did the backup actually keep every photo? Compare the contents, spot renames and export a report without changing either folder.
+两个文件夹各有 5 个文件，为什么备份里还是少了一段视频？[看四处差异](https://weiwwwwww.github.io/photo-transfer-check/#sample)
 
-[Try the five-file example](https://weiwwwwww.github.io/photo-transfer-check/)　[中文说明](https://github.com/weiwwwwww/photo-transfer-check#使用)
+Find photos after a rename or move. If the drives are on separate computers, save one inventory on each and compare the two later.
+
+[Find by content](https://weiwwwwww.github.io/photo-transfer-check/#content) · [打开工具](https://weiwwwwww.github.io/photo-transfer-check/) · [离线版](https://github.com/weiwwwwww/photo-transfer-check/releases/download/web-v1.1.0/photo-check.html) · [中文说明](https://github.com/weiwwwwww/photo-transfer-check#已经整理过照片)
 
 ---
 
