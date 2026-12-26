@@ -1,8 +1,16 @@
 # Small tools for the files you already have
 
-压缩包乱码、表格丢了前导零、相册迁移后找不到原片，都可以直接用示例试一遍。
+上游合入了哪几行、压缩包为什么乱码、表格里的零去了哪里、迁移的原片还能不能找到，都可以先用示例试一遍。
 
-Try the examples without choosing a personal file. Each tool also runs offline from a single HTML file. Your files stay on your device.
+Try the examples with sample data. The Git tool runs locally with Node.js. The other three work offline from a single HTML file.
+
+### [Hunkleft](https://github.com/weiwwwwww/hunkleft) · Git 分支逐段核对
+
+同一文件改了两处，上游只采纳了一处？点开报告里的 `src/reader.ts`，看看第 23 行为什么还要处理。
+
+See which edits survived a partial squash or cherry-pick. Compare committed snapshots and open a local report with matching line numbers.
+
+[Try the branch example](https://weiwwwwww.github.io/hunkleft/) · [中文示例](https://weiwwwwww.github.io/hunkleft/#zh) · [下载命令行工具](https://github.com/weiwwwwww/hunkleft/releases/latest/download/hunkleft.mjs) · [中文说明](https://github.com/weiwwwwww/hunkleft/blob/main/README.zh-CN.md)
 
 ### [ZipName Lab](https://github.com/weiwwwwww/zip-name-lab) · ZIP 文件名修复
 
