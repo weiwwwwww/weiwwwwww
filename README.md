@@ -1,8 +1,16 @@
 # Small tools for the files you already have
 
-上游合入了哪几行、压缩包为什么乱码、表格里的零去了哪里、迁移的原片还能不能找到，都可以先用示例试一遍。
+这里有几款离线工具，帮你核对改版后的字幕、Git 分支、压缩包文件名、表格编号和迁移后的照片。每款都有能直接查看的示例。
 
-Try the examples with sample data. The Git tool runs locally with Node.js. The other three work offline from a single HTML file.
+Try any example with sample data. Four tools work offline from a single HTML file. The Git tool runs locally with Node.js.
+
+### [CueRebase](https://github.com/weiwwwwww/cuerebase) · 剪辑改版后对齐批注与字幕
+
+旧版 28.250 秒的镜头，在新版里出现了两次。沿着金线找到两处，选出需要保留批注的那一次。
+
+Move review notes, SRT and WebVTT between cuts. Check repeated shots and find the four seconds of fresh footage in the sample.
+
+[Trace a note](https://weiwwwwww.github.io/cuerebase/) · [中文示例](https://weiwwwwww.github.io/cuerebase/#zh) · [离线版](https://github.com/weiwwwwww/cuerebase/releases/download/v1.0.0/cuerebase.html) · [中文说明](https://github.com/weiwwwwww/cuerebase/blob/main/README.zh-CN.md)
 
 ### [Hunkleft](https://github.com/weiwwwwww/hunkleft) · Git 分支逐段核对
 
