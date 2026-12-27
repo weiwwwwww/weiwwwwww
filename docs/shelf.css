@@ -111,9 +111,9 @@ footer{margin:36px 0 0;padding:14px 0 23px;border-top:1px solid #c3cdc4;color:#5
  .split{display:flex;flex-direction:column;gap:14px;align-items:stretch}
  #choices{border:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
  #choices a{display:flex;padding:9px 11px;min-height:52px;align-items:center;border:1px solid #b7c1b5;border-radius:8px}
- #choices a:last-child{grid-column:1/-1;min-height:46px}
- #choices a:last-child strong{display:inline}
- #choices a:last-child .problem span{display:inline;margin-left:10px}
+ #choices a:last-child:nth-child(odd){grid-column:1/-1;min-height:46px}
+ #choices a:last-child:nth-child(odd) strong{display:inline}
+ #choices a:last-child:nth-child(odd) .problem span{display:inline;margin-left:10px}
  .num,.arr{display:none}
  .problem strong{font-size:.93rem;line-height:1.28;letter-spacing:-.015em;overflow-wrap:anywhere}
  .problem span{font-size:.79rem;margin-top:2px}
@@ -175,6 +175,25 @@ footer{margin:36px 0 0;padding:14px 0 23px;border-top:1px solid #c3cdc4;color:#5
  .git .codePair{grid-column:1/-1;grid-row:2}
  .git .row>code{font-size:.75rem}
  header{gap:12px}
+}
+.beacons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.beacons.one{grid-template-columns:minmax(0,350px)}
+.beaconCard{min-width:0;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fffef9}
+.beaconCard img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.beaconInfo{padding:10px 13px}
+.beaconLine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 9px;align-items:baseline;line-height:1.45;font-size:.88rem;color:var(--gray);overflow-wrap:anywhere}
+.beaconLine strong,.beaconLine code{color:var(--ink);font-size:1em}
+.beaconLine+.beaconLine{margin-top:5px}
+.beaconLine:nth-child(3){border-top:1px solid var(--line);padding-top:7px;margin-top:8px}
+@media(max-width:520px){
+ .beacons{gap:7px}
+ .beaconInfo{padding:9px}
+ .beaconLine{font-size:.79rem}
+ .beaconLine:nth-child(-n+2){display:grid}
+}
+@media(max-width:360px){
+ .beaconInfo{padding:7px}
+ .beaconLine{font-size:.76rem}
 }
 @media(forced-colors:active){
  #choices a[aria-current],.pick button[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-4px}

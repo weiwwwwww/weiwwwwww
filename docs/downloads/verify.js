@@ -6,7 +6,7 @@
   const say = (en, cn) => zh ? cn : en;
   const alternate = byId('language');
   function linkLanguage() {
-    alternate.hash = /^#(?:check|list|ids|zip|photos|cuts|git)$/.test(location.hash)
+    alternate.hash = /^#(?:check|list|ids|zip|photos|cuts|git|takeout)$/.test(location.hash)
       ? location.hash : '';
   }
   linkLanguage();

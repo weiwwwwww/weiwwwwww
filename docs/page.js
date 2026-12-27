@@ -5,7 +5,8 @@ const menu = {
   zip: ['ZipName Lab', 'zip-name-lab', 'ZIP names look broken', 'ZIP 文件名乱码', 'ZIP / UTF-8'],
   photos: ['Photo Transfer Check', 'photo-transfer-check', 'Is the backup complete?', '备份里少了文件？', 'JPG / HEIC / MOV'],
   cuts: ['CueRebase', 'cuerebase', 'Notes follow an old cut', '剪辑改版后批注错位', 'CSV / SRT / VTT'],
-  git: ['Hunkleft', 'hunkleft', 'Part of a patch landed', 'Git 只合入部分改动', 'GIT / NODE.JS']
+  git: ['Hunkleft', 'hunkleft', 'Part of a patch landed', 'Git 只合入部分改动', 'GIT / NODE.JS'],
+  takeout: ['Takeout Part Map', 'takeout-part-map', 'Where is the photo’s JSON?', '照片的 JSON 在哪个包？', 'GOOGLE PHOTOS / ZIP']
 };
 const keys = Object.keys(menu);
 const $ = id => document.getElementById(id);
@@ -176,7 +177,35 @@ function git() {
   const pick=control([t('Both edits','两个改动'),t('Needs review','只看待核对')],0,render,t('Filter edits','筛选改动'));
   $('desk').append(pick,table);
 }
-const renderers = {ids,zip,photos,cuts,git};
+function takeout() {
+  head('Same name and size. Same photo?', '名字和大小一样，照片也一样吗？');
+  const view = box('beacons');
+  function card(dark) {
+    const tag = dark ? 'S2' : 'S1';
+    const image = make('img');
+    image.width=640;
+    image.height=360;
+    image.src='practice/'+(dark?'night':'day')+'.png';
+    image.alt=dark?t('A lighthouse at night','夜晚的灯塔'):t('A lighthouse in daylight','白天的灯塔');
+    const info=box('beaconInfo',
+      box('beaconLine',make('strong','',tag+(dark?t(' · Night',' · 夜晚'):t(' · Day',' · 白天'))),
+        code((dark?'22:15':'10:15')+' UTC')),
+      box('beaconLine',code('Beacon.png'),span(t('9,860 bytes','9,860 字节'))),
+      box('beaconLine',span(t('Picture ZIP','照片所在包')),code(dark?'2-001':'1-001')),
+      box('beaconLine',span(t('JSON ZIP','JSON 所在包')),code(dark?'2-001':'1-002')));
+    return box('beaconCard',image,info);
+  }
+  const options=control([t('Both','对照'),t('S1 only','只看 S1'),t('S2 only','只看 S2')],0,index=>{
+    view.classList.toggle('one',index!==0);
+    view.replaceChildren(...(index ? [card(index===2)] : [card(false),card(true)]));
+    if (index===1) tip('The first series splits the photo and its JSON across two ZIPs. Keep parts 001 and 002 together.', '第一组照片在第 001 包，配套的 JSON 在第 002 包。核对时要一起选中这两个包。');
+    else if (index===2) tip('The night photo and its JSON share one ZIP. The other series uses exactly the same paths.', '第二组的夜景和 JSON 在同一个包里。另一组也用了完全相同的路径。');
+    else tip('These PNGs use different colors. Keep the two series separate. Try the exercise to find the JSON and spot a replacement.', '两张图的颜色不同。请把两个系列分开保存。用下面的练习包找出各自的 JSON，再查出被替换的照片。');
+  },t('Choose the export series','选择导出系列'));
+  $('desk').append(options,view);
+}
+
+const renderers = {ids,zip,photos,cuts,git,takeout};
 function render() {
   const parts = location.hash.slice(1).split('/');
   const wanted = /^(en|zh)$/.test(parts[0]) ? parts[0] : /^zh/i.test(navigator.language) ? 'zh' : 'en';
@@ -189,7 +218,7 @@ function render() {
   const [name,slug,question,cn,format] = menu[page];
   const home=site+slug+'/';
   document.documentElement.lang=t('en','zh-CN');
-  $('over').textContent=t('FIVE FILE CHECKS','5 个文件核对工具');
+  $('over').textContent=t('SIX FILE CHECKS','6 个文件核对工具');
   $('heading').textContent=t('What changed?', '文件哪里变了？');
   $('intro').textContent=t('Pick a problem and try the switches. The examples use invented data.','选个问题，动手切换看看。这里用的全是示例数据。');
   document.title=t(question,cn)+' · '+name;
@@ -214,9 +243,10 @@ function render() {
   $('format').textContent=format;
   $('desk').replaceChildren();
   renderers[page]();
-  $('open').textContent=page==='git'?t('Open Git report ↗','打开 Git 报告 ↗'):
+  $('open').textContent=page==='takeout'?t('Try both checks →','用示例包练习 →'):
+    page==='git'?t('Open Git report ↗','打开 Git 报告 ↗'):
     t('Open '+name+' ↗','打开'+({ids:'表格工具',zip:'文件名修复工具',cuts:'剪辑工具',photos:'照片核对工具'})[page]+' ↗');
-  $('open').href=home+(page==='photos'?'#content':page==='ids'?'#'+lang+'/compare':'#'+lang);
+  $('open').href=page==='takeout'?t('practice/index.html','practice/zh/index.html'):home+(page==='photos'?'#content':page==='ids'?'#'+lang+'/compare':'#'+lang);
   $('repo').textContent=t('View repository ↗','查看 GitHub 仓库 ↗');
   $('repo').href=github+slug;
   $('fine').textContent=t('This page uses sample data only. No file uploads or analytics scripts.', '本页只演示示例数据，不上传文件，不使用统计脚本。');

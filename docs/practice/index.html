@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data: file:; object-src 'none'; form-action 'none'; connect-src 'none'; base-uri 'none'">
+<meta name="description" content="Both ZIPs contain Harbor/Beacon.png. Both images are 9,860 bytes. The first shows daylight. The second shows night. Try a three-ZIP exercise with two synthetic images.">
+<title>Two Google Takeout photos have the same name and size · Takeout Part Map</title>
+<link rel="stylesheet" href="beacon.css">
+<link rel="canonical" href="https://weiwwwwww.github.io/weiwwwwww/practice/">
+<link rel="alternate" hreflang="en" href="https://weiwwwwww.github.io/weiwwwwww/practice/">
+<link rel="alternate" hreflang="zh-CN" href="https://weiwwwwww.github.io/weiwwwwww/practice/zh/">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <a href="../index.html#en/takeout">← All six examples</a>
+  <span class="divider"></span>
+  <a href="zh/index.html" lang="zh-CN">中文</a>
+</header>
+<main>
+<section class="intro">
+ <p class="kicker">GOOGLE PHOTOS &nbsp; / &nbsp; TAKEOUT PRACTICE</p>
+ <h1>Same name. Same size.<br>Same photo?</h1>
+ <p>Both ZIPs contain Harbor/Beacon.png. Both images are 9,860 bytes. The first shows daylight. The second shows night. Try a three-ZIP exercise with two synthetic images.</p>
+ <div class="buttons">
+  <a class="cta" href="beacon-pair.zip" download>Download practice ZIP ↓</a>
+  <span>88 KiB · 2 tools and 3 ZIPs</span>
+ </div>
+ <p class="hint">On Windows, use Chrome or Edge. Extract the practice pack once. Leave the three ZIPs in <code>Parts</code> packed. You can open <code>START.html</code> offline.</p>
+</section>
+<section class="pictures" aria-label="Compare the two original illustrations">
+<figure class="photo day">
+ <img src="day.png" alt="A white lighthouse above turquoise water in daylight" width="640" height="360">
+ <figcaption>
+ <div class="row"><b>S1 · Day</b><code>Beacon.png</code></div>
+ <div class="line"><span>9,860 bytes</span><span>10:15 UTC</span></div>
+ <dl>
+  <div><dt>Picture</dt><dd>1-001</dd></div>
+  <div><dt>JSON</dt><dd>1-002</dd></div>
+ </dl>
+ <p class="prefix">SHA-256 &nbsp; <code>a01faf1b68b4…</code></p>
+ </figcaption>
+</figure>
+<figure class="photo night">
+ <img src="night.png" alt="The same lighthouse shines under a full moon" width="640" height="360">
+ <figcaption>
+ <div class="row"><b>S2 · Night</b><code>Beacon.png</code></div>
+ <div class="line"><span>9,860 bytes</span><span>22:15 UTC</span></div>
+ <dl>
+  <div><dt>Picture</dt><dd>2-001</dd></div>
+  <div><dt>JSON</dt><dd>2-001</dd></div>
+ </dl>
+ <p class="prefix">SHA-256 &nbsp; <code>eb745958679b…</code></p>
+ </figcaption>
+</figure>
+</section>
+<div class="explain">The numbers above are the endings of the ZIP filenames. Times come from the two sample JSON files. The SHA-256 prefixes show that the PNG contents differ.</div>
+<section class="step" id="find">
+ <div class="number">01</div>
+ <div>
+  <h2>Find the matching JSON</h2>
+  <p>Open <strong>Takeout Part Map</strong>. Choose the three ZIPs inside <code>Parts</code> together. The built-in sample will disappear. Select <strong>Path overlap</strong>.</p>
+  <p>Look for <strong>two rows</strong>. The daytime picture is in part 001 of S1, its JSON in part 002 of S1. The night picture and its JSON are together in S2. The map pairs names within each series. It never reads the timestamps inside JSON.</p>
+  <a class="stepLink" href="https://weiwwwwww.github.io/takeout-part-map/#en">Open Takeout Part Map ↗</a>
+ </div>
+</section>
+<section class="step" id="check">
+ <div class="number">02</div>
+ <div>
+  <h2>Spot a silent replacement</h2>
+  <p>The practice pack simulates a copy that replaced the first picture with the second. Open <strong>Photo Transfer Check</strong>. Choose the <code>Before</code> folder on the left and <code>After</code> on the right. Keep <strong>Compare paths</strong> selected and choose <strong>Verify files</strong>.</p>
+  <p>Expect <strong>one changed file</strong>. Both folders contain one file called Beacon.png with the same byte count. The different colors are encoded in their PNG palettes. This check compares the actual file contents.</p>
+  <a class="stepLink" href="https://weiwwwwww.github.io/photo-transfer-check/">Open Photo Transfer Check ↗</a>
+ </div>
+</section>
+<aside><strong>For your own export</strong>
+ <p>Use a desktop browser and keep your original ZIPs. Extract each ZIP to its own folder to avoid overwriting files. A name match alone cannot confirm that metadata belongs to a particular photo. Verify actual copies before removing anything.</p>
+ <p>The example is synthetic. The tools run locally. No accounts, real photos or uploads are needed.</p>
+</aside>
+<details><summary>Check your download</summary><p>beacon-pair.zip · 89753 bytes</p><p>SHA-256</p><code class="hash">87a84e3bb02cd5c382646a402b47b92cba048b2214dd3f2485e6a9a8afda08e0</code></details>
+</main>
+<footer><span>Versions and source</span>
+ <a href="https://github.com/weiwwwwww/takeout-part-map/releases/tag/v1.0.0">Takeout Part Map v1.0.0</a>
+ <a href="https://github.com/weiwwwwww/photo-transfer-check/releases/tag/web-v1.1.0">Photo Transfer Check v1.1.0</a>
+</footer>
+</body>
+</html>

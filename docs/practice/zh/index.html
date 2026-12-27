@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data: file:; object-src 'none'; form-action 'none'; connect-src 'none'; base-uri 'none'">
+<meta name="description" content="两个 ZIP 里都有 Harbor/Beacon.png，每张都是 9,860 字节。用这三份模拟压缩包，试着找回两张图各自的 JSON，再查出复制时被覆盖的那张图。">
+<title>两张 Google 相册导出的照片同名、同大小，怎么核对？ · Takeout Part Map</title>
+<link rel="stylesheet" href="../beacon.css">
+<link rel="canonical" href="https://weiwwwwww.github.io/weiwwwwww/practice/zh/">
+<link rel="alternate" hreflang="en" href="https://weiwwwwww.github.io/weiwwwwww/practice/">
+<link rel="alternate" hreflang="zh-CN" href="https://weiwwwwww.github.io/weiwwwwww/practice/zh/">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <a href="../../index.html#zh/takeout">← 全部六个示例</a>
+  <span class="divider"></span>
+  <a href="../index.html" lang="en">English</a>
+</header>
+<main>
+<section class="intro">
+ <p class="kicker">GOOGLE 相册 &nbsp; / &nbsp; 分包练习</p>
+ <h1>同名、同大小，<br>就是同一张照片吗？</h1>
+ <p>两个 ZIP 里都有 Harbor/Beacon.png，每张都是 9,860 字节。用这三份模拟压缩包，试着找回两张图各自的 JSON，再查出复制时被覆盖的那张图。</p>
+ <div class="buttons">
+  <a class="cta" href="../beacon-pair.zip" download>下载练习包 ↓</a>
+  <span>88 KiB · 2 个工具和 3 个 ZIP</span>
+ </div>
+ <p class="hint">Windows 上建议用 Chrome 或 Edge。示例包只解压一层。打开 <code>ZH.html</code> 即可断网练习。保留 <code>Parts</code> 里的三个 ZIP，不用再解压。</p>
+</section>
+<section class="pictures" aria-label="两张原图对照">
+<figure class="photo day">
+ <img src="../day.png" alt="白天，白色灯塔下是碧蓝海面" width="640" height="360">
+ <figcaption>
+ <div class="row"><b>S1 · 白天</b><code>Beacon.png</code></div>
+ <div class="line"><span>9,860 字节</span><span>10:15 UTC</span></div>
+ <dl>
+  <div><dt>照片</dt><dd>1-001</dd></div>
+  <div><dt>JSON</dt><dd>1-002</dd></div>
+ </dl>
+ <p class="prefix">SHA-256 &nbsp; <code>a01faf1b68b4…</code></p>
+ </figcaption>
+</figure>
+<figure class="photo night">
+ <img src="../night.png" alt="月光下，同一座灯塔亮起暖色灯光" width="640" height="360">
+ <figcaption>
+ <div class="row"><b>S2 · 夜晚</b><code>Beacon.png</code></div>
+ <div class="line"><span>9,860 字节</span><span>22:15 UTC</span></div>
+ <dl>
+  <div><dt>照片</dt><dd>2-001</dd></div>
+  <div><dt>JSON</dt><dd>2-001</dd></div>
+ </dl>
+ <p class="prefix">SHA-256 &nbsp; <code>eb745958679b…</code></p>
+ </figcaption>
+</figure>
+</section>
+<div class="explain">上面的编号是 ZIP 文件名末尾的数字，时间来自两个示例 JSON。两张 PNG 的 SHA-256 开头不同，文件内容也不同。</div>
+<section class="step" id="find">
+ <div class="number">01</div>
+ <div>
+  <h2>配套 JSON 在哪个包？</h2>
+  <p>打开 <strong>Takeout Part Map</strong>，一次选中 <code>Parts</code> 里的三个 ZIP，替换首页自带的示例。点 <strong>路径重叠</strong>。</p>
+  <p>会出现 <strong>两行</strong>。白天的图在 S1 第 001 包，JSON 在 S1 第 002 包。夜晚的图和 JSON 同在 S2 第 001 包。工具按同系列内的路径查找候选，不读取 JSON 内的时间。</p>
+  <a class="stepLink" href="https://weiwwwwww.github.io/takeout-part-map/#zh">打开分包查询 ↗</a>
+ </div>
+</section>
+<section class="step" id="check">
+ <div class="number">02</div>
+ <div>
+  <h2>复制后，原图还在吗？</h2>
+  <p>练习包模拟了一次覆盖。打开 <strong>Photo Transfer Check</strong>，左侧选择 <code>Before</code> 文件夹，右侧选择 <code>After</code>。保留 <strong>核对路径</strong>，点 <strong>开始核对</strong>。</p>
+  <p>会看到 <strong>1 个文件内容不同</strong>。两边都只有一张 Beacon.png，连字节数也一样。两张图使用了不同的 PNG 调色板，核对实际内容就能发现差异。</p>
+  <a class="stepLink" href="https://weiwwwwww.github.io/photo-transfer-check/">打开相册迁移核对 ↗</a>
+ </div>
+</section>
+<aside><strong>换成自己的照片时</strong>
+ <p>建议用电脑浏览器，保留原始 ZIP，分开解压到不同文件夹，避免相互覆盖。仅凭名称无法确认 JSON 归属。删除任何原件前，请单独核对副本内容。</p>
+ <p>图片和目录都是为了练习而制作的。两个工具都在本机运行，无需账号、真实照片或上传文件。</p>
+</aside>
+<details><summary>核对下载文件</summary><p>beacon-pair.zip · 89753 字节</p><p>SHA-256</p><code class="hash">87a84e3bb02cd5c382646a402b47b92cba048b2214dd3f2485e6a9a8afda08e0</code></details>
+</main>
+<footer><span>版本与源码</span>
+ <a href="https://github.com/weiwwwwww/takeout-part-map/releases/tag/v1.0.0">Takeout Part Map v1.0.0</a>
+ <a href="https://github.com/weiwwwwww/photo-transfer-check/releases/tag/web-v1.1.0">Photo Transfer Check v1.1.0</a>
+</footer>
+</body>
+</html>

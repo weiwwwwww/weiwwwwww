@@ -1,16 +1,24 @@
 # What changed? · 文件哪里变了？
 
-[Try five examples](https://weiwwwwww.github.io/weiwwwwww/#en/cuts) · [中文互动示例](https://weiwwwwww.github.io/weiwwwwww/#zh/cuts) · [Offline downloads](https://weiwwwwww.github.io/weiwwwwww/downloads/) · [离线工具箱](https://weiwwwwww.github.io/weiwwwwww/downloads/zh/)
+[Six examples](https://weiwwwwww.github.io/weiwwwwww/#en/takeout) · [中文互动示例](https://weiwwwwww.github.io/weiwwwwww/#zh/takeout) · [Offline downloads](https://weiwwwwww.github.io/weiwwwwww/downloads/) · [离线工具箱](https://weiwwwwww.github.io/weiwwwwww/downloads/zh/)
 
-A shot appears twice in a new cut. An Excel return changes the last three digits of a parcel ID. An equal file count hides a missing video. Try each case with sample data.
+**Two files called `Beacon.png`, both 9,860 bytes.** The pictures are different. Which ZIP holds the JSON for the daytime scene?
 
-新版剪辑里，同一个镜头出现了两次。旧版第 28.250 秒的批注，应该放在哪里？点图切换时间点，看看它被移到了哪里。
+两张照片的名字和大小都一样，一张是白天，一张是夜晚。[用三个模拟 ZIP 试一遍](https://weiwwwwww.github.io/weiwwwwww/practice/zh/)，找出各自的 JSON，再看看复制时被覆盖了哪张图。
 
-[![Trace a note from 28.250 seconds to 14.250 and 43.250 in a new cut](assets/examples.png)](https://weiwwwwww.github.io/weiwwwwww/#en/cuts)
+[![Two lighthouse images with the same path and byte count, across two Google Photos export series](assets/examples.png)](https://weiwwwwww.github.io/weiwwwwww/#en/takeout)
 
-[Download all four HTML tools in one ZIP](https://weiwwwwww.github.io/weiwwwwww/downloads/four-file-tools-2026-12.zip) (117 kB). Extract the folder and open `START.html`. The included examples work offline.
+### [Takeout Part Map](https://github.com/weiwwwwww/takeout-part-map) · 查找相册分布在哪几个 ZIP
 
-四款工具一次下载，全部解压后打开 `ZH.html`，可以断网试用。[核对下载文件](https://weiwwwwww.github.io/weiwwwwww/downloads/zh/#check)。Git 工具 Hunkleft 另行下载，需要 Node.js 20+ 和 Git 2.45+。
+[Try the exercise](https://weiwwwwww.github.io/weiwwwwww/practice/) or [get the offline practice pack](https://weiwwwwww.github.io/weiwwwwww/practice/beacon-pair.zip) (88 KiB). Extract just the outer ZIP and open `START.html`. Three synthetic ZIPs and two tools are included. No personal photos needed.
+
+[打开分包查询](https://weiwwwwww.github.io/takeout-part-map/#zh) · [中文说明](https://github.com/weiwwwwww/takeout-part-map/blob/main/README.zh-CN.md) · [下载离线版](https://github.com/weiwwwwww/takeout-part-map/releases/latest/download/takeout-part-map.html)。练习包只解压一层，打开 `ZH.html` 就能断网练习。
+
+### More offline tools · 其他离线工具
+
+[Download the four-tool pack](https://weiwwwwww.github.io/weiwwwwww/downloads/four-file-tools-2026-12.zip) (117 kB). Extract the folder and open `START.html`. The included examples work offline.
+
+表格、文件名、照片核对和字幕工具另有四合一包，解压后打开 `ZH.html`，可以断网试用。[核对下载文件](https://weiwwwwww.github.io/weiwwwwww/downloads/zh/#check)。Git 工具 Hunkleft 另行下载，需要 Node.js 20+ 和 Git 2.45+。
 
 ### [CueRebase](https://github.com/weiwwwwww/cuerebase) · 剪辑改版后对齐批注与字幕
 
