@@ -1,8 +1,16 @@
-# Small tools for the files you already have
+# What changed? · 文件哪里变了？
 
-这里有几款离线工具，帮你核对改版后的字幕、Git 分支、压缩包文件名、表格编号和迁移后的照片。每款都有能直接查看的示例。
+[Try five examples](https://weiwwwwww.github.io/weiwwwwww/#en/cuts) · [中文互动示例](https://weiwwwwww.github.io/weiwwwwww/#zh/cuts)
 
-Try any example with sample data. Four tools work offline from a single HTML file. The Git tool runs locally with Node.js.
+A shot appears twice in a new cut. An Excel return changes the last three digits of a parcel ID. An equal file count hides a missing video. Try each case with sample data.
+
+新版剪辑里，同一个镜头出现了两次。旧版第 28.250 秒的批注，应该放在哪里？点图切换时间点，看看它被移到了哪里。
+
+[![Trace a note from 28.250 seconds to 14.250 and 43.250 in a new cut](assets/examples.png)](https://weiwwwwww.github.io/weiwwwwww/#en/cuts)
+
+Four tools run offline as a single HTML file each. Hunkleft uses Node.js to compare local Git branches.
+
+四款工具下载单个 HTML 文件即可离线用。Git 分支核对在本机运行，需要 Node.js。
 
 ### [CueRebase](https://github.com/weiwwwwww/cuerebase) · 剪辑改版后对齐批注与字幕
 
@@ -30,11 +38,11 @@ Compare filename decodings side by side. Fix a filtered group, keep individual p
 
 ### [ID Sheet](https://github.com/weiwwwwww/id-sheet) · 长编号保真
 
-Excel 中的 `000421` 回传后变成了 `421`？即使行序打乱，也能按记录号查出差异。
+寄出时是 `000421`，回传后只剩 `421`？按记录号匹配原表与回传表，直接看高亮标出的差异。
 
 Keep IDs intact on the way into Excel. Match returned XLSX or CSV rows by key and download a review with the original row numbers.
 
-[Try the parcel example](https://weiwwwwww.github.io/id-sheet/) · [离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-sheet.html) · [中文说明](https://github.com/weiwwwwww/id-sheet/blob/main/README.zh-CN.md)
+[Compare parcel IDs](https://weiwwwwww.github.io/id-sheet/#en/compare) · [中文示例](https://weiwwwwww.github.io/id-sheet/#zh/compare) · [离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-sheet.html) · [中文说明](https://github.com/weiwwwwww/id-sheet/blob/main/README.zh-CN.md)
 
 ### [Photo Transfer Check](https://github.com/weiwwwwww/photo-transfer-check) · 相册迁移核对
 
