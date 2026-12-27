@@ -1,6 +1,6 @@
 # What changed? · 文件哪里变了？
 
-[Try five examples](https://weiwwwwww.github.io/weiwwwwww/#en/cuts) · [中文互动示例](https://weiwwwwww.github.io/weiwwwwww/#zh/cuts)
+[Try five examples](https://weiwwwwww.github.io/weiwwwwww/#en/cuts) · [中文互动示例](https://weiwwwwww.github.io/weiwwwwww/#zh/cuts) · [Offline downloads](https://weiwwwwww.github.io/weiwwwwww/downloads/) · [离线工具箱](https://weiwwwwww.github.io/weiwwwwww/downloads/zh/)
 
 A shot appears twice in a new cut. An Excel return changes the last three digits of a parcel ID. An equal file count hides a missing video. Try each case with sample data.
 
@@ -8,15 +8,15 @@ A shot appears twice in a new cut. An Excel return changes the last three digits
 
 [![Trace a note from 28.250 seconds to 14.250 and 43.250 in a new cut](assets/examples.png)](https://weiwwwwww.github.io/weiwwwwww/#en/cuts)
 
-Four tools run offline as a single HTML file each. Hunkleft uses Node.js to check a branch or a single commit against a release.
+[Download all four HTML tools in one ZIP](https://weiwwwwww.github.io/weiwwwwww/downloads/four-file-tools-2026-12.zip) (117 kB). Extract the folder and open `START.html`. The included examples work offline.
 
-四款工具下载单个 HTML 文件即可离线用。用 Hunkleft 核对 Git 分支或单次提交需要 Node.js。
+四款工具一次下载，全部解压后打开 `ZH.html`，可以断网试用。[核对下载文件](https://weiwwwwww.github.io/weiwwwwww/downloads/zh/#check)。Git 工具 Hunkleft 另行下载，需要 Node.js 20+ 和 Git 2.45+。
 
 ### [CueRebase](https://github.com/weiwwwwww/cuerebase) · 剪辑改版后对齐批注与字幕
 
-剪掉中间 3 秒后，最后一句字幕从第 9 秒移到了第 6 秒。拖入 LosslessCut 的 .llc 工程或秒数 CSV 和原片字幕，直接下载对齐后的 SRT 或 VTT。
+[用 12 秒港口短片试一遍](https://weiwwwwww.github.io/cuerebase/harbor/zh/)。剪掉中间 3 秒后，最后一句字幕从第 9 秒移到第 6 秒。切换成片上的新旧字幕，在同一帧看差别。
 
-Retiming after a trim? Drop in a LosslessCut project and the original subtitles. You can also [trace one review note to two shots](https://weiwwwwww.github.io/cuerebase/#en) across edits.
+[Compare captions on the same frame](https://weiwwwwww.github.io/cuerebase/harbor/). Drop in a LosslessCut project and an SRT or VTT file to sync your own cut. You can also [trace one review note to two shots](https://weiwwwwww.github.io/cuerebase/#en).
 
 [Sync subtitles](https://weiwwwwww.github.io/cuerebase/#en/srt) · [同步一份字幕](https://weiwwwwww.github.io/cuerebase/#zh/srt) · [离线版](https://github.com/weiwwwwww/cuerebase/releases/latest/download/cuerebase.html) · [中文说明](https://github.com/weiwwwwww/cuerebase/blob/main/README.zh-CN.md)
 
@@ -30,9 +30,9 @@ Check a backport after a squash or cherry-pick. Switch between the branch and a 
 
 ### [ZipName Lab](https://github.com/weiwwwwww/zip-name-lab) · ZIP 文件名修复
 
-一个 ZIP 里中文、日文各用一种编码？先逐项选，再筛出一批一起改，选错可以撤销。
+[Windows 拒绝解压带冒号的文件名？](https://weiwwwwww.github.io/zip-name-lab/#zh/windows) 预览里 `15:40.txt` 会变成 `15-40 (2).txt`，已有的 `15-40.txt` 保留原名。
 
-Compare filename decodings side by side. Fix a filtered group, keep individual picks and save a UTF-8 copy without recompressing the contents.
+[Preview Windows filename fixes](https://weiwwwwww.github.io/zip-name-lab/#en/windows), choose the encoding for each group and save a UTF-8 copy without recompressing the contents.
 
 [Try a mixed ZIP](https://weiwwwwww.github.io/zip-name-lab/) · [72 个文件的例子](https://github.com/weiwwwwww/zip-name-lab/blob/main/checklist.zh-CN.md) · [离线版](https://github.com/weiwwwwww/zip-name-lab/releases/latest/download/zip-name-lab.html) · [中文说明](https://github.com/weiwwwwww/zip-name-lab/blob/main/README.zh-CN.md)
 

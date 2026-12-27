@@ -196,6 +196,8 @@ function render() {
   $('language').textContent=t('中文','English');
   $('language').lang=t('zh-CN','en');
   $('language').href=href(page,zh?'en':'zh');
+  $('downloads').href=t('downloads/index.html','downloads/zh/index.html');
+  $('downloads').textContent=t('Downloads ↓','离线下载 ↓');
   $('skip').textContent=t('Skip to example','跳到示例');
   $('choices').setAttribute('aria-label',t('Choose a problem','选择一个问题'));
   $('choices').replaceChildren();
@@ -214,7 +216,7 @@ function render() {
   renderers[page]();
   $('open').textContent=page==='git'?t('Open Git report ↗','打开 Git 报告 ↗'):
     t('Open '+name+' ↗','打开'+({ids:'表格工具',zip:'文件名修复工具',cuts:'剪辑工具',photos:'照片核对工具'})[page]+' ↗');
-  $('open').href=home+(page==='photos'?'#content':page==='ids'?'#'+lang+'/compare':['cuts','git'].includes(page)?'#'+lang:'');
+  $('open').href=home+(page==='photos'?'#content':page==='ids'?'#'+lang+'/compare':'#'+lang);
   $('repo').textContent=t('View repository ↗','查看 GitHub 仓库 ↗');
   $('repo').href=github+slug;
   $('fine').textContent=t('This page uses sample data only. No file uploads or analytics scripts.', '本页只演示示例数据，不上传文件，不使用统计脚本。');
