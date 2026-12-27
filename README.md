@@ -8,25 +8,25 @@ A shot appears twice in a new cut. An Excel return changes the last three digits
 
 [![Trace a note from 28.250 seconds to 14.250 and 43.250 in a new cut](assets/examples.png)](https://weiwwwwww.github.io/weiwwwwww/#en/cuts)
 
-Four tools run offline as a single HTML file each. Hunkleft uses Node.js to compare local Git branches.
+Four tools run offline as a single HTML file each. Hunkleft uses Node.js to check a branch or a single commit against a release.
 
-四款工具下载单个 HTML 文件即可离线用。Git 分支核对在本机运行，需要 Node.js。
+四款工具下载单个 HTML 文件即可离线用。用 Hunkleft 核对 Git 分支或单次提交需要 Node.js。
 
 ### [CueRebase](https://github.com/weiwwwwww/cuerebase) · 剪辑改版后对齐批注与字幕
 
-旧版 28.250 秒的镜头，在新版里出现了两次。沿着金线找到两处，选出需要保留批注的那一次。
+剪掉中间 3 秒后，最后一句字幕从第 9 秒移到了第 6 秒。拖入 LosslessCut 的 .llc 工程或秒数 CSV 和原片字幕，直接下载对齐后的 SRT 或 VTT。
 
-Move review notes, SRT and WebVTT between cuts. Check repeated shots and find the four seconds of fresh footage in the sample.
+Retiming after a trim? Drop in a LosslessCut project and the original subtitles. You can also [trace one review note to two shots](https://weiwwwwww.github.io/cuerebase/#en) across edits.
 
-[Trace a note](https://weiwwwwww.github.io/cuerebase/) · [中文示例](https://weiwwwwww.github.io/cuerebase/#zh) · [离线版](https://github.com/weiwwwwww/cuerebase/releases/download/v1.0.0/cuerebase.html) · [中文说明](https://github.com/weiwwwwww/cuerebase/blob/main/README.zh-CN.md)
+[Sync subtitles](https://weiwwwwww.github.io/cuerebase/#en/srt) · [同步一份字幕](https://weiwwwwww.github.io/cuerebase/#zh/srt) · [离线版](https://github.com/weiwwwwww/cuerebase/releases/latest/download/cuerebase.html) · [中文说明](https://github.com/weiwwwwww/cuerebase/blob/main/README.zh-CN.md)
 
 ### [Hunkleft](https://github.com/weiwwwwww/hunkleft) · Git 分支逐段核对
 
-同一文件改了两处，上游只采纳了一处？点开报告里的 `src/reader.ts`，看看第 23 行为什么还要处理。
+同一文件改了两处，上游只采纳了一处？在整个分支和最后一次提交之间切换，点开 `src/reader.ts` 找到剩下的一处。
 
-See which edits survived a partial squash or cherry-pick. Compare committed snapshots and open a local report with matching line numbers.
+Check a backport after a squash or cherry-pick. Switch between the branch and a single commit, then open a file to inspect each change.
 
-[Try the branch example](https://weiwwwwww.github.io/hunkleft/) · [中文示例](https://weiwwwwww.github.io/hunkleft/#zh) · [下载命令行工具](https://github.com/weiwwwwww/hunkleft/releases/latest/download/hunkleft.mjs) · [中文说明](https://github.com/weiwwwwww/hunkleft/blob/main/README.zh-CN.md)
+[Check a commit](https://weiwwwwww.github.io/hunkleft/#en/commit) · [核对单次提交](https://weiwwwwww.github.io/hunkleft/#zh/commit) · [下载命令行工具](https://github.com/weiwwwwww/hunkleft/releases/latest/download/hunkleft.mjs) · [中文说明](https://github.com/weiwwwwww/hunkleft/blob/main/README.zh-CN.md)
 
 ### [ZipName Lab](https://github.com/weiwwwwww/zip-name-lab) · ZIP 文件名修复
 
