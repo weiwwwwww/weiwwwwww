@@ -1,21 +1,30 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- 设定字符集与移动设备宽度，让中文示例和窄屏表格正确显示。 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Try six file checks for Google Photos Takeout ZIPs, backups, CSV and Excel IDs, ZIP filenames, subtitles and Git patches.">
+<!-- 使用工具页稳定地址，将导入前检查和回传核对同时写入页面简介。 -->
+<link rel="canonical" href="https://weiwwwwww.github.io/weiwwwwww/">
+<meta name="description" content="Check Excel IDs before import and after a file comes back. Try local tools for Google Photos Takeout, backups, ZIP names, subtitles and Git patches.">
+<!-- 只加载本站资源，禁用数据上报、表单提交和对外请求。 -->
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<!-- 复用主页的主样式；单列检查入口只在 Excel 示例出现。 -->
 <title>What changed? · Six file checks</title>
 <link rel="icon" type="image/svg+xml" href="mark.svg">
 <link rel="stylesheet" href="shelf.css">
+<link rel="stylesheet" href="before-excel.css">
+<!-- 先加载示例计算逻辑，再由原有脚本生成导航和交互区。 -->
 <script src="checks.js" defer></script>
 <script src="page.js" defer></script>
 </head>
 <body>
+<!-- 键盘访问时可以跳过导航，直接阅读样例。 -->
 <a id="skip" href="#example" class="skip">Skip to example</a>
 <div class="wrap">
+  <!-- 导航始终保留公开主页、语言和离线工具入口。 -->
   <header>
     <a class="brand" href="https://github.com/weiwwwwww"><img src="mark.svg" alt="" width="30" height="30">weiwwwwww</a>
     <span class="stripe"></span>
@@ -23,24 +32,37 @@
     <a id="downloads" href="downloads/index.html">Downloads ↓</a>
   </header>
   <main>
+    <!-- 提示先用虚构示例试用，避免用户误以为需要上传资料。 -->
     <div class="lead">
       <div><p class="over" id="over">SIX FILE CHECKS</p><h1 id="heading">What changed?</h1></div>
       <p class="intro" id="intro">Choose a problem. Try it with sample data before using your own files.</p>
     </div>
+    <!-- 宽屏左右排列六个问题和当前示例，窄屏按原有样式顺序阅读。 -->
     <div class="split">
       <nav id="choices" aria-label="Choose a problem"></nav>
       <article id="example" tabindex="-1" aria-labelledby="title">
+        <!-- 由当前选项填充题号、文件类型、操作控件和可朗读的结果。 -->
         <div class="meta"><span id="position"></span><span id="format"></span></div>
         <h2 id="title"></h2>
         <div id="desk"></div>
         <p id="explain" class="answer" aria-live="polite" aria-atomic="true"></p>
+        <!-- 回传核对使用原主按钮；还未打开 Excel 的用户可以直接检查一列。 -->
+        <a class="before-excel" lang="en" href="https://weiwwwwww.github.io/id-sheet/collision/">
+          <span>Before import</span><strong>Check a column of IDs</strong>
+        </a>
+        <a class="before-excel" lang="zh-CN" href="https://weiwwwwww.github.io/id-sheet/collision/zh/">
+          <span>还没导入 Excel？</span><strong>先检查一列编号</strong>
+        </a>
+        <!-- 原有工具与仓库链接保持原顺序，随当前演示切换。 -->
         <div class="links"><a id="open"></a><a id="repo"></a></div>
       </article>
     </div>
+    <!-- 浏览器禁用脚本时仍保留可用的直接链接。 -->
     <noscript>
       <p>The examples need JavaScript. <a href="downloads/index.html">Get the offline tools</a></p>
       <p lang="zh-CN">互动示例需要 JavaScript。也可以<a href="downloads/zh/index.html">直接下载离线工具</a>。</p>
       <ul>
+       <li><a href="https://weiwwwwww.github.io/id-sheet/collision/">Check IDs before import</a> · <a href="https://weiwwwwww.github.io/id-sheet/collision/zh/" lang="zh-CN">导入前检查编号</a></li>
        <li><a href="https://weiwwwwww.github.io/id-sheet/">ID Sheet · Excel</a></li>
        <li><a href="https://weiwwwwww.github.io/zip-name-lab/">ZipName Lab · ZIP</a></li>
        <li><a href="https://weiwwwwww.github.io/photo-transfer-check/#content">Photo Transfer Check</a></li>
@@ -50,6 +72,7 @@
       </ul>
     </noscript>
   </main>
+  <!-- 在样例之后标明数据范围并提供下一题的快捷入口。 -->
   <footer><span class="fine" id="fine">Synthetic examples · No uploads or analytics in this page</span>
     <a id="more" class="more" href="#en/zip">Next example →</a>
   </footer>

@@ -5,7 +5,7 @@
 | What are you checking? · 想查什么 | Try it with a sample · 用示例试一下 |
 | --- | --- |
 | Photo exports · 相册备份 | [Find the right ZIP · 定位分包](https://weiwwwwww.github.io/takeout-part-map/#zh) · [Compare two folders · 对比两个文件夹](https://weiwwwwww.github.io/photo-transfer-check/#sample) |
-| Spreadsheets · Excel 长编号 | [Spot changed IDs · 找出被改写的编号](https://weiwwwwww.github.io/id-sheet/#zh/compare) |
+| Spreadsheets · Excel 长编号 | [Before import · 导入前查重](https://weiwwwwww.github.io/id-sheet/collision/zh/) · [After return · 回传后比对](https://weiwwwwww.github.io/id-sheet/#zh/compare) |
 | Video · 剪掉一段后的字幕 | [Watch a 12-second example · 看字幕怎么跟着变](https://weiwwwwww.github.io/cuerebase/harbor/zh/) |
 | ZIP filenames · 文件名修复 | [Preview Windows-safe names · 预览解压时要改的文件名](https://weiwwwwww.github.io/zip-name-lab/#zh/windows) |
 | Code review · 分支核对 | [Find the missing edit · 找到没合进去的改动](https://weiwwwwww.github.io/hunkleft/#zh/commit) |
@@ -54,9 +54,9 @@ Check a backport after a squash or cherry-pick. Switch between the branch and a 
 
 ### [ID Sheet](https://github.com/weiwwwwww/id-sheet) · 长编号保真
 
-寄出时是 `000421`，回传后只剩 `421`？按记录号匹配原表与回传表，直接看高亮标出的差异。
+还没导入 Excel？[用 7 行示例试试](https://weiwwwwww.github.io/id-sheet/collision/zh/)。`000421` 和 `421` 原本不同，按数字导入后可能变成同一个编号。导出的检查表只列行号、组号和原因，不含原编号。
 
-Keep IDs intact on the way into Excel. Match returned XLSX or CSV rows by key and download a review with the original row numbers.
+[Check a column before opening it in Excel](https://weiwwwwww.github.io/id-sheet/collision/). See which IDs could collapse into the same number. If you already have a file back, compare its rows by key, even after a sort.
 
 [Compare parcel IDs](https://weiwwwwww.github.io/id-sheet/#en/compare) · [中文示例](https://weiwwwwww.github.io/id-sheet/#zh/compare) · [离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-sheet.html) · [中文说明](https://github.com/weiwwwwww/id-sheet/blob/main/README.zh-CN.md)
 

@@ -1,0 +1,37 @@
+/* 默认隐藏辅助链接，只有选择 Excel 示例且语言一致时才显示一条。 */
+.before-excel {
+  display: none;
+}
+
+/* 复用现有导航的选中状态，切换题目或语言时无需增加事件处理脚本。 */
+html:lang(en) #choices:has([data-page="ids"][aria-current="page"]) + article .before-excel:lang(en),
+html:lang(zh) #choices:has([data-page="ids"][aria-current="page"]) + article .before-excel:lang(zh) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  min-height: 46px;
+  margin: 0 0 18px;
+  border-block: 1px solid var(--line);
+  padding: 11px 2px;
+  font-size: .94rem;
+  text-decoration: none;
+}
+
+/* 先说明适用时机，突出能点击的检查动作。 */
+.before-excel span {
+  color: var(--gray);
+  font-weight: 400;
+}
+
+/* 保留文字下划线，键盘焦点继续使用原页面的醒目边框。 */
+.before-excel strong {
+  color: #255c45;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 鼠标和键盘反馈一致，链接实际文字保持不变。 */
+.before-excel:is(:hover, :focus-visible) strong {
+  color: var(--warn);
+}
