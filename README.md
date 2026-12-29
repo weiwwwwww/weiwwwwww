@@ -2,6 +2,14 @@
 
 [Six examples](https://weiwwwwww.github.io/weiwwwwww/#en/takeout) · [中文互动示例](https://weiwwwwww.github.io/weiwwwwww/#zh/takeout) · [Offline downloads](https://weiwwwwww.github.io/weiwwwwww/downloads/) · [离线工具箱](https://weiwwwwww.github.io/weiwwwwww/downloads/zh/)
 
+| What are you checking? · 想查什么 | Try it with a sample · 用示例试一下 |
+| --- | --- |
+| Photo exports · 相册备份 | [Find the right ZIP · 定位分包](https://weiwwwwww.github.io/takeout-part-map/#zh) · [Compare two folders · 对比两个文件夹](https://weiwwwwww.github.io/photo-transfer-check/#sample) |
+| Spreadsheets · Excel 长编号 | [Spot changed IDs · 找出被改写的编号](https://weiwwwwww.github.io/id-sheet/#zh/compare) |
+| Video · 剪掉一段后的字幕 | [Watch a 12-second example · 看字幕怎么跟着变](https://weiwwwwww.github.io/cuerebase/harbor/zh/) |
+| ZIP filenames · 文件名修复 | [Preview Windows-safe names · 预览解压时要改的文件名](https://weiwwwwww.github.io/zip-name-lab/#zh/windows) |
+| Code review · 分支核对 | [Find the missing edit · 找到没合进去的改动](https://weiwwwwww.github.io/hunkleft/#zh/commit) |
+
 **Two files called `Beacon.png`, both 9,860 bytes.** The pictures are different. Which ZIP holds the JSON for the daytime scene?
 
 两张照片的名字和大小都一样，一张是白天，一张是夜晚。[用三个模拟 ZIP 试一遍](https://weiwwwwww.github.io/weiwwwwww/practice/zh/)，找出各自的 JSON，再看看复制时被覆盖了哪张图。
@@ -59,6 +67,11 @@ Keep IDs intact on the way into Excel. Match returned XLSX or CSV rows by key an
 Find photos after a rename or move. If the drives are on separate computers, save one inventory on each and compare the two later.
 
 [Find by content](https://weiwwwwww.github.io/photo-transfer-check/#content) · [打开工具](https://weiwwwwww.github.io/photo-transfer-check/) · [离线版](https://github.com/weiwwwwww/photo-transfer-check/releases/download/web-v1.1.0/photo-check.html) · [中文说明](https://github.com/weiwwwwww/photo-transfer-check#已经整理过照片)
+
+### Merged contributions · 已合入的开源贡献
+
+- [Tencent TDesign React · Pagination #4584](https://github.com/Tencent/tdesign-react/pull/4584) — Avoid duplicate change events when a page jump resolves to the current page. 快速跳转仍在当前页时，恢复页码并避免重复触发回调。
+- [A02 Boot Scaffold · Batch validation](https://github.com/xw19980224/a02-boot-scaffold/commit/2802b43c28379db623639bdb34c7416e97710d2f) — Validate collection elements and map keys and values in batch requests. 在批量请求中校验集合元素及映射的键和值。
 
 ---
 
