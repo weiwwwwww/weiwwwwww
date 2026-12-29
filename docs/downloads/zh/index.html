@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+<!-- 双语入口采用统一编码，内容安全策略限制为站内脚本和样式。 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
@@ -8,17 +9,21 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>离线小工具下载 · 核对 Excel 编号、ZIP 文件名、照片、字幕和 Git 改动</title>
 <meta name="description" content="一次打包下载四款 HTML 工具。修复 ZIP 文件名，核对长编号和照片备份，调整剪辑后的字幕。支持本机核对下载文件，Git 命令行工具另附。">
+<!-- 指定发布页面和两种语言的互链，搜索结果可以直接进入对应语言。 -->
 <link rel="canonical" href="https://weiwwwwww.github.io/weiwwwwww/downloads/zh/">
 <link rel="alternate" hreflang="en" href="https://weiwwwwww.github.io/weiwwwwww/downloads/">
 <link rel="alternate" hreflang="zh-CN" href="https://weiwwwwww.github.io/weiwwwwww/downloads/zh/">
 <link rel="alternate" hreflang="x-default" href="https://weiwwwwww.github.io/weiwwwwww/downloads/">
+<!-- 图标、样式和文件校验逻辑全部使用本站静态资源。 -->
 <link rel="icon" type="image/svg+xml" href="../../mark.svg">
 <link rel="stylesheet" href="../guide.css">
 <script defer src="../verify.js"></script>
 </head>
 <body>
+<!-- 键盘访问时可直接进入工具列表。 -->
 <a href="#list" class="skip">跳到工具列表</a>
 <div class="wrap">
+<!-- 顶部提供主页、语言切换与源仓库导航。 -->
 <header>
  <a href="../../index.html#zh/cuts" class="home"><img alt="" width="28" height="28" src="../../mark.svg">weiwwwwww</a>
  <span class="rule"></span>
@@ -26,12 +31,14 @@
  <a href="https://github.com/weiwwwwww/weiwwwwww">GitHub ↗</a>
 </header>
 <main>
+<!-- 保留原有四件套的版本和文件指纹，单列检查工具另行提供。 -->
  <div class="mast">
   <div class="pitch">
    <div class="kicker"><i></i>工具下载 &nbsp; / &nbsp; 2026.12</div>
    <h1>离线文件工具箱</h1>
    <p>核对表格编号和照片备份，修复 ZIP 文件名，调整字幕时间。四个 HTML 文件，断网也能用。</p>
   </div>
+<!-- 下载前展示打包内容及精确大小，解压后可以断网使用。 -->
   <aside class="pack" aria-label="四合一压缩包" data-size="117118" data-file="four-file-tools-2026-12.zip" data-sha="0fe4f2803a22bc37b9f9316f6d328adc5b0201af5275a9da73544be88174e58d">
    <div class="packet">
     <svg aria-hidden="true" viewBox="0 0 68 52" width="62" height="48" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8">
@@ -46,21 +53,27 @@
    <p>全部解压，在电脑上打开 <code>ZH.html</code> 试用。</p>
   </aside>
  </div>
+<!-- 按常见问题跳到对应工具，不把用户文件带入网址。 -->
  <nav aria-label="快速定位"><a href="#ids">Excel</a><a href="#zip">ZIP</a><a href="#photos">照片</a><a href="#cuts">字幕</a><a href="#git">Git</a><a href="#takeout">分包</a><a class="jump" href="#check">核对下载文件 ↓</a></nav>
+<!-- 本节的四个原有单文件均已放入原版工具包。 -->
  <section id="list" aria-labelledby="four">
   <h2 id="four">压缩包内的四款工具</h2>
   <p class="sub">只需要其中一款？点文件名就能从 GitHub 单独下载。在线试用时，用示例数据就够了。</p>
+<!-- 表格转换器的附件内容未变。新增的单列检查页面放在单独链接中。 -->
 <article id="ids" aria-labelledby="title-ids" data-size="69603" data-file="id-sheet.html" data-sha="f7a079bd64540f47bd260a9904809ad6a426fcc0f72fdf2a0c6eaf88636bf3a5">
  <div class="serial" aria-hidden="true">01</div>
  <div class="guide"><div class="caption"><a href="https://github.com/weiwwwwww/id-sheet">ID Sheet ↗</a><span>CSV · XLSX</span></div>
   <h3 id="title-ids">Excel 改了快递单号</h3>
   <p>用记录号对齐两张表，顺序打乱也能核对。R-01 少了开头三个零。R-02 仍有 18 位，末尾的 957 却变成了 000。</p>
-  <div class="previews"><a href="https://weiwwwwww.github.io/id-sheet/#zh/compare">看回传差异 →</a></div>
+  <div class="previews"><a href="https://weiwwwwww.github.io/id-sheet/collision/zh/">导入前检查一列 →</a><a href="https://weiwwwwww.github.io/id-sheet/#zh/compare">看回传差异 →</a></div>
+  <!-- 两个独立版只含单列检查，保留原值前需要另行确认。 -->
+  <p class="require">只处理一列？<a data-size="70375" data-file="id-check-zh.html" data-sha="02b4734c3f51310802e2f64bf3932823b03285cb7587aa7e53bf0377047ac3ed" href="https://github.com/weiwwwwww/id-sheet/releases/download/v1.3.0/id-check-zh.html">单独下载中文版</a> · <a data-size="70260" data-file="id-check.html" data-sha="05f7bcd494a8f0a06a7cba7ee5ecd2b92809b0de833a39e0ecf931c58755225a" href="https://github.com/weiwwwwww/id-sheet/releases/download/v1.3.0/id-check.html">English</a>。可查丢零风险，把原编号存成文本格式的 Excel。单列检查页不在四合一包内。</p>
 
  </div>
- <div class="file"><a href="https://github.com/weiwwwwww/id-sheet/releases/download/v1.2.0/id-sheet.html" class="single" aria-label="下载 id-sheet.html">id-sheet.html <span aria-hidden="true">↓</span></a>
-  <div class="size"><a href="https://github.com/weiwwwwww/id-sheet/releases/tag/v1.2.0">v1.2.0</a> · 69,603 字节</div></div>
+ <div class="file"><a href="https://github.com/weiwwwwww/id-sheet/releases/download/v1.3.0/id-sheet.html" class="single" aria-label="下载 id-sheet.html">id-sheet.html <span aria-hidden="true">↓</span></a>
+  <div class="size"><a href="https://github.com/weiwwwwww/id-sheet/releases/tag/v1.3.0">v1.3.0</a> · 69,603 字节</div></div>
 </article>
+<!-- ZIP 文件名工具保留原有的下载版本和校验值。 -->
 <article id="zip" aria-labelledby="title-zip" data-size="75207" data-file="zip-name-lab.html" data-sha="bbfff8650eead8f13ceddadb10aca06f0e11c46dbd4a9ae127e3ffbf06b237c0">
  <div class="serial" aria-hidden="true">02</div>
  <div class="guide"><div class="caption"><a href="https://github.com/weiwwwwww/zip-name-lab">ZipName Lab ↗</a><span>ZIP · UTF-8</span></div>
@@ -72,6 +85,7 @@
  <div class="file"><a href="https://github.com/weiwwwwww/zip-name-lab/releases/download/v1.2.0/zip-name-lab.html" class="single" aria-label="下载 zip-name-lab.html">zip-name-lab.html <span aria-hidden="true">↓</span></a>
   <div class="size"><a href="https://github.com/weiwwwwww/zip-name-lab/releases/tag/v1.2.0">v1.2.0</a> · 75,207 字节</div></div>
 </article>
+<!-- 照片对照功能使用原网页版本，不读取用户相册。 -->
 <article id="photos" aria-labelledby="title-photos" data-size="51481" data-file="photo-check.html" data-sha="a99aeabfabc9678d912fe04a2c51354bdf74f50c117619d44b1d010fc99e83f0">
  <div class="serial" aria-hidden="true">03</div>
  <div class="guide"><div class="caption"><a href="https://github.com/weiwwwwww/photo-transfer-check">Photo Transfer Check ↗</a><span>JPG · MOV</span></div>
@@ -83,6 +97,7 @@
  <div class="file"><a href="https://github.com/weiwwwwww/photo-transfer-check/releases/download/web-v1.1.0/photo-check.html" class="single" aria-label="下载 photo-check.html">photo-check.html <span aria-hidden="true">↓</span></a>
   <div class="size"><a href="https://github.com/weiwwwwww/photo-transfer-check/releases/tag/web-v1.1.0">web-v1.1.0</a> · 51,481 字节</div></div>
 </article>
+<!-- 字幕工具的示例及原版离线文件均独立提供。 -->
 <article id="cuts" aria-labelledby="title-cuts" data-size="114973" data-file="cuerebase.html" data-sha="152dca013b08e0c321ea13cbc1ebdb622e3bd28981e1dfa8d3ae0a8202091b46">
  <div class="serial" aria-hidden="true">04</div>
  <div class="guide"><div class="caption"><a href="https://github.com/weiwwwwww/cuerebase">CueRebase ↗</a><span>LLC · SRT · VTT</span></div>
@@ -95,9 +110,11 @@
   <div class="size"><a href="https://github.com/weiwwwwww/cuerebase/releases/tag/v1.1.0">v1.1.0</a> · 114,973 字节</div></div>
 </article>
  </section>
+<!-- 另列需要单独取得的命令行程序和照片分包工具。 -->
  <section aria-labelledby="cli">
   <h2 id="cli">单独下载</h2>
   <p class="sub">Git 命令行工具和 Google 相册分包查询可以单独下载，两款都在四合一压缩包之外。</p>
+<!-- 标明命令行工具依赖的运行环境。 -->
 <article id="git" aria-labelledby="title-git" data-size="52151" data-file="hunkleft.mjs" data-sha="4bafd844ebd29d0b3c1abec52b2fc902e25e286cdb64ba93c7729993c3fa71cf">
  <div class="serial" aria-hidden="true">05</div>
  <div class="guide"><div class="caption"><a href="https://github.com/weiwwwwww/hunkleft">Hunkleft ↗</a><span>NODE.JS · GIT</span></div>
@@ -109,6 +126,7 @@
  <div class="file"><a href="https://github.com/weiwwwwww/hunkleft/releases/download/v1.1.0/hunkleft.mjs" class="single" aria-label="下载 hunkleft.mjs">hunkleft.mjs <span aria-hidden="true">↓</span></a>
   <div class="size"><a href="https://github.com/weiwwwwww/hunkleft/releases/tag/v1.1.0">v1.1.0</a> · 52,151 字节</div></div>
 </article>
+<!-- 照片分包查询与练习包分开列出，使用不同的校验值。 -->
 <article id="takeout" aria-labelledby="title-takeout" data-size="61585" data-file="takeout-part-map.html" data-sha="519e267e8e23b83030a27dbc1961578157c792a3342f51b231b0ff258e59a5ed">
  <div class="serial" aria-hidden="true">06</div>
  <div class="guide"><div class="caption"><a href="https://github.com/weiwwwwww/takeout-part-map">Takeout Part Map ↗</a><span>GOOGLE PHOTOS · ZIP</span></div>
@@ -121,12 +139,14 @@
   <div class="size"><a href="https://github.com/weiwwwwww/takeout-part-map/releases/tag/v1.0.0">v1.0.0</a> · 61,585 字节</div></div>
 </article>
  </section>
+<!-- 用户主动选文件后仅在本机按字节和指纹核对。 -->
  <section id="check" aria-labelledby="verify">
   <div>
    <h2 id="verify">核对下载文件</h2>
    <p>可以核对上面的压缩包、练习包或任一单文件。浏览器只在本机用 SHA-256 比对本页所列版本，文件不会上传。</p>
    <a class="sums" href="../SHA256SUMS.txt">SHA256SUMS.txt ↗</a>
   </div>
+<!-- 浏览器能力不足时保留手工核对下载清单的提示。 -->
   <div class="verify">
    <div id="enhanced" hidden>
     <label class="choose"><span>选择要核对的文件</span><input type="file" id="file" accept=".html,.zip,.mjs"></label>
@@ -137,6 +157,7 @@
   </div>
  </section>
 </main>
+<!-- 页尾提供六项体验的返回入口和仓库地址。 -->
 <footer><a href="../../index.html#zh/ids">← 回到六个互动示例</a><a href="https://github.com/weiwwwwww/">GitHub ↗</a></footer>
 </div>
 </body>

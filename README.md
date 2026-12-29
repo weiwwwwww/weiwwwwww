@@ -54,11 +54,11 @@ Check a backport after a squash or cherry-pick. Switch between the branch and a 
 
 ### [ID Sheet](https://github.com/weiwwwwww/id-sheet) · 长编号保真
 
-还没导入 Excel？[用 7 行示例试试](https://weiwwwwww.github.io/id-sheet/collision/zh/)。`000421` 和 `421` 原本不同，按数字导入后可能变成同一个编号。导出的检查表只列行号、组号和原因，不含原编号。
+还没导入 Excel？[用 7 行示例试试](https://weiwwwwww.github.io/id-sheet/collision/zh/)。`000421` 和 `421` 原本不同，按数字导入后可能变成同一个编号。请人核对时可导出不含编号的行号表。自己留存时，确认后可把整列原值按文本存成 Excel。
 
-[Check a column before opening it in Excel](https://weiwwwwww.github.io/id-sheet/collision/). See which IDs could collapse into the same number. If you already have a file back, compare its rows by key, even after a sort.
+[Check a column before opening it in Excel](https://weiwwwwww.github.io/id-sheet/collision/). Spot IDs that could collapse into the same number. Share an ID-free row report or save the original column as text in Excel. Match returned rows by key even after a sort.
 
-[Compare parcel IDs](https://weiwwwwww.github.io/id-sheet/#en/compare) · [中文示例](https://weiwwwwww.github.io/id-sheet/#zh/compare) · [离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-sheet.html) · [中文说明](https://github.com/weiwwwwww/id-sheet/blob/main/README.zh-CN.md)
+[Compare parcel IDs](https://weiwwwwww.github.io/id-sheet/#en/compare) · [中文示例](https://weiwwwwww.github.io/id-sheet/#zh/compare) · [单列检查离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-check-zh.html) · [整表离线版](https://github.com/weiwwwwww/id-sheet/releases/latest/download/id-sheet.html) · [中文说明](https://github.com/weiwwwwww/id-sheet/blob/main/README.zh-CN.md)
 
 ### [Photo Transfer Check](https://github.com/weiwwwwww/photo-transfer-check) · 相册迁移核对
 
